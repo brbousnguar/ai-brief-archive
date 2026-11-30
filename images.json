@@ -310,5 +310,12 @@
     "page": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "rank": 1,
     "story": "OpenAI shows GPT-6 models designing new proteins, validated in the wet lab"
+  },
+  "2026-11-30": {
+    "alt": "",
+    "image": "https://i.insider.com/6b08918273f126f9eccbae40?width=1200&format=jpeg",
+    "page": "https://www.businessinsider.com/stanford-physicist-openai-astra-quantum-gravity-smart-people-say-2026-11",
+    "rank": 1,
+    "story": "An OpenAI-linked physicist's GPT-6 Astra quantum gravity paper meets heavy skepticism"
   }
 }
