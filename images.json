@@ -317,5 +317,12 @@
     "page": "https://www.businessinsider.com/stanford-physicist-openai-astra-quantum-gravity-smart-people-say-2026-11",
     "rank": 1,
     "story": "An OpenAI-linked physicist's GPT-6 Astra quantum gravity paper meets heavy skepticism"
+  },
+  "2026-12-01": {
+    "alt": "GitHub card for the anthropics/formal-math repository, home of the four lattice papers",
+    "image": "https://opengraph.githubassets.com/1/anthropics/formal-math",
+    "page": "https://ai-tldr.dev/releases/anthropic-lattice-cryptography-papers",
+    "rank": 1,
+    "story": "Anthropic publishes lattice cryptography papers found by an internal Claude model"
   }
 }
