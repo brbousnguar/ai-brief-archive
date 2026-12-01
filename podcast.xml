@@ -14,6 +14,16 @@
     <itunes:type>episodic</itunes:type>
     <lastBuildDate>Tue, 01 Dec 2026 07:36:00 +0100</lastBuildDate>
     <item>
+      <title>Anthropic publishes a Claude-found quantum attack on lattice cryptography</title>
+      <link>https://ai.heybrahim.com/briefs/2026-12-01.html</link>
+      <guid>https://ai.heybrahim.com/briefs/2026-12-01.html</guid>
+      <pubDate>Tue, 01 Dec 2026 07:36:00 +0100</pubDate>
+      <description>Anthropic says an internal Claude model found a quantum algorithm against the math under ML-KEM, though it is not practical at real key sizes, and OpenAI and Sam Altman argued that limits on superintelligence must keep people in control.</description>
+      <enclosure url="https://ai.heybrahim.com/audio/2026-12-01.mp3" length="1193497" type="audio/mpeg"/>
+      <itunes:duration>239</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>OpenAI-linked physicist&#x27;s GPT-6 Astra quantum gravity paper meets heavy skepticism</title>
       <link>https://ai.heybrahim.com/briefs/2026-11-30.html</link>
       <guid>https://ai.heybrahim.com/briefs/2026-11-30.html</guid>
