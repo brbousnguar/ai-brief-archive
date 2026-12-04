@@ -14,6 +14,16 @@
     <itunes:type>episodic</itunes:type>
     <lastBuildDate>Fri, 04 Dec 2026 07:41:00 +0100</lastBuildDate>
     <item>
+      <title>Eight tech giants urge a rush to post-quantum cryptography</title>
+      <link>https://ai.heybrahim.com/briefs/2026-12-04.html</link>
+      <guid>https://ai.heybrahim.com/briefs/2026-12-04.html</guid>
+      <pubDate>Fri, 04 Dec 2026 07:41:00 +0100</pubDate>
+      <description>Amazon, Anthropic, Apple, Google, OpenAI and others issued a joint statement after a US agency advisory, three days after Anthropic&#x27;s Claude-found lattice paper. The OpenAI Foundation also put money behind nonprofits, and Mistral shipped a physics model for crash simulation.</description>
+      <enclosure url="https://ai.heybrahim.com/audio/2026-12-04.mp3" length="1457842" type="audio/mpeg"/>
+      <itunes:duration>291</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Anthropic publishes a Claude-found quantum attack on lattice cryptography</title>
       <link>https://ai.heybrahim.com/briefs/2026-12-01.html</link>
       <guid>https://ai.heybrahim.com/briefs/2026-12-01.html</guid>
