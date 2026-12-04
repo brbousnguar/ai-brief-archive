@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ai.heybrahim.com/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://ai.heybrahim.com/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://ai.heybrahim.com/about.html</loc></url>
-  <url><loc>https://ai.heybrahim.com/sources.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://ai.heybrahim.com/sources.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://ai.heybrahim.com/briefs/2026-12-04.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://ai.heybrahim.com/briefs/2026-12-01.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://ai.heybrahim.com/briefs/2026-11-30.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://ai.heybrahim.com/briefs/2026-11-27.html</loc><lastmod>2026-11-27</lastmod></url>
@@ -53,7 +54,8 @@
   <url><loc>https://ai.heybrahim.com/briefs/2026-09-08.html</loc><lastmod>2026-09-08</lastmod></url>
   <url><loc>https://ai.heybrahim.com/briefs/2026-09-07.html</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://ai.heybrahim.com/briefs/2026-09-05.html</loc><lastmod>2026-09-05</lastmod></url>
-  <url><loc>https://ai.heybrahim.com/stories/index.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://ai.heybrahim.com/stories/index.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://ai.heybrahim.com/stories/anthropic-lattice-cryptography.html</loc></url>
   <url><loc>https://ai.heybrahim.com/stories/amodei-pace-the-frontier.html</loc></url>
   <url><loc>https://ai.heybrahim.com/stories/nvidia-jensen-huang-spy-affair.html</loc></url>
   <url><loc>https://ai.heybrahim.com/stories/anthropic-claude-riemann-proof.html</loc></url>

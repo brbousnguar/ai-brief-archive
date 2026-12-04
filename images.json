@@ -324,5 +324,12 @@
     "page": "https://ai-tldr.dev/releases/anthropic-lattice-cryptography-papers",
     "rank": 1,
     "story": "Anthropic publishes lattice cryptography papers found by an internal Claude model"
+  },
+  "2026-12-04": {
+    "alt": "OpenAI Foundation logo and \u201cIntroducing Frontier for All\u201d on green",
+    "image": "https://images.ctfassets.net/otoa9rt8o2ha/2FFvgvvH3xM4OTvdW14Ppw/e4a78c2e7465e5acf9e408099c51e80b/introducing-frontier-for-all-seo.png",
+    "page": "https://openaifoundation.org/en-US/news/introducing-frontier-for-all",
+    "rank": 2,
+    "story": "OpenAI Foundation commits $100 million to Frontier for All"
   }
 }
