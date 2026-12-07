@@ -14,6 +14,16 @@
     <itunes:type>episodic</itunes:type>
     <lastBuildDate>Mon, 07 Dec 2026 08:31:00 +0100</lastBuildDate>
     <item>
+      <title>OpenAI and Anthropic say their models found weaknesses in internet cryptography</title>
+      <link>https://ai.heybrahim.com/briefs/2026-12-07.html</link>
+      <guid>https://ai.heybrahim.com/briefs/2026-12-07.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:31:00 +0100</pubDate>
+      <description>A joint statement on Dec 5 says both labs separately found weaknesses in cryptography in use today, and Dario Amodei publicly pushed back on a critic who says Anthropic will fight strong AI laws. Hugging Face also added container repositories to the Hub.</description>
+      <enclosure url="https://ai.heybrahim.com/audio/2026-12-07.mp3" length="1304983" type="audio/mpeg"/>
+      <itunes:duration>261</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Eight tech giants urge a rush to post-quantum cryptography</title>
       <link>https://ai.heybrahim.com/briefs/2026-12-04.html</link>
       <guid>https://ai.heybrahim.com/briefs/2026-12-04.html</guid>
