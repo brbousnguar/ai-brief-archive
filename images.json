@@ -331,5 +331,12 @@
     "page": "https://openaifoundation.org/en-US/news/introducing-frontier-for-all",
     "rank": 2,
     "story": "OpenAI Foundation commits $100 million to Frontier for All"
+  },
+  "2026-12-07": {
+    "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+    "page": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "rank": 1,
+    "story": "OpenAI and Anthropic say their models separately found weaknesses in internet cryptography"
   }
 }
