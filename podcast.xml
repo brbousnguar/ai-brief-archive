@@ -14,6 +14,16 @@
     <itunes:type>episodic</itunes:type>
     <lastBuildDate>Tue, 08 Dec 2026 10:58:00 +0100</lastBuildDate>
     <item>
+      <title>NVIDIA&#x27;s Nemotron-Cascade wins a NeurIPS best paper award</title>
+      <link>https://ai.heybrahim.com/briefs/2026-12-08.html</link>
+      <guid>https://ai.heybrahim.com/briefs/2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 10:58:00 +0100</pubDate>
+      <description>A quiet stretch since the Dec 7 brief. NVIDIA says its staged reinforcement-learning recipe for reasoning models won a NeurIPS best paper award, and Mistral keeps filling out its Forged family with an open multimodal embedding model. Neither OpenAI nor Anthropic posted anything new on the cryptography story.</description>
+      <enclosure url="https://ai.heybrahim.com/audio/2026-12-08.mp3" length="1037241" type="audio/mpeg"/>
+      <itunes:duration>207</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>OpenAI and Anthropic say their models found weaknesses in internet cryptography</title>
       <link>https://ai.heybrahim.com/briefs/2026-12-07.html</link>
       <guid>https://ai.heybrahim.com/briefs/2026-12-07.html</guid>
