@@ -338,5 +338,12 @@
     "page": "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "rank": 1,
     "story": "OpenAI and Anthropic say their models separately found weaknesses in internet cryptography"
+  },
+  "2026-12-08": {
+    "alt": "",
+    "image": "https://ai4s.fyi/og/en/timeline.png",
+    "page": "https://ai4s.fyi/timeline/e/neurips-2026-best-paper-nvidia-nemotron-cascade",
+    "rank": 1,
+    "story": "NVIDIA's Nemotron-Cascade wins a NeurIPS best paper award"
   }
 }
