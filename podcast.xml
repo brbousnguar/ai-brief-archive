@@ -14,6 +14,16 @@
     <itunes:type>episodic</itunes:type>
     <lastBuildDate>Tue, 15 Dec 2026 06:52:00 +0100</lastBuildDate>
     <item>
+      <title>OpenAI&#x27;s Skydive lets ChatGPT drive your Mac by voice in near real time</title>
+      <link>https://ai.heybrahim.com/briefs/2026-12-15.html</link>
+      <guid>https://ai.heybrahim.com/briefs/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 06:52:00 +0100</pubDate>
+      <description>First brief since Dec 8. OpenAI also published a post on the limits human understanding should place on AI capabilities, and Anthropic launched an official podcast. NVIDIA says Nemotron passed 200M downloads on Hugging Face.</description>
+      <enclosure url="https://ai.heybrahim.com/audio/2026-12-15.mp3" length="1249055" type="audio/mpeg"/>
+      <itunes:duration>250</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>NVIDIA&#x27;s Nemotron-Cascade wins a NeurIPS best paper award</title>
       <link>https://ai.heybrahim.com/briefs/2026-12-08.html</link>
       <guid>https://ai.heybrahim.com/briefs/2026-12-08.html</guid>
