@@ -345,5 +345,12 @@
     "page": "https://ai4s.fyi/timeline/e/neurips-2026-best-paper-nvidia-nemotron-cascade",
     "rank": 1,
     "story": "NVIDIA's Nemotron-Cascade wins a NeurIPS best paper award"
+  },
+  "2026-12-15": {
+    "alt": "",
+    "image": "https://cdn.macstories.net/images/uploads/2026/12/14/titlecard-1797260676701-6577cc89fe.png",
+    "page": "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again",
+    "rank": 1,
+    "story": "OpenAI ships Skydive, a voice-driven computer-use agent for the ChatGPT Mac app"
   }
 }
