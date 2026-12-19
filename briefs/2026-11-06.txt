@@ -11,6 +11,7 @@ Signal: this is the follow-through on Tuesday's Cathedral security sprint — no
 Source: https://www.reuters.com/technology/openai-launches-gpt-6-cyber-with-critical-cybersecurity-rating-2026-11-05
 
 02 · Anthropic open-sources FlashProve, a way to cryptographically prove which model answered
+Running story: https://ai.heybrahim.com/stories/anthropic-flashprove-provable-inference.html
 Per Anthropic's own research post, FlashProve is an open-source prototype for "provable inference": a cryptographic proof that a specific reply came from a specific AI model, without exposing the model's weights. On a single H100 GPU it proves a 400B-parameter mixture-of-experts model (Llama 4 Maverick) at roughly 110 tokens/second, with each proof only about 19 MB and verifiable in seconds — Anthropic says the best prior open method, VerInf, took over 14 hours to prove 1,000 tokens. Anthropic's Frontier Red Team built it with collaborators at EPFL, MIT and StarkWare, and frames the use case as making it harder to hijack a chat session or spoof which model actually served a response, plus letting safety evaluators confirm they're testing the model that's really in production.
 Signal: a genuinely new primitive, not an incremental benchmark — FlashProve proves a 400B-parameter model's output 70-95x faster than the fastest prior open method (VerInf), which makes "verify this response really came from this exact model" practical for the first time rather than a research curiosity.
 Source: https://www.anthropic.com/research/provable-inference

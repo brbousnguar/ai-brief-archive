@@ -6,6 +6,7 @@ Meta Connect puts Muse at the center of Meta's whole AI bet; Anthropic's new bio
 Zuckerberg's Meta Connect keynote reframed the company's glasses and hardware line entirely around Muse; Anthropic's new molecular biology lab had roughly 950 Claude agents autonomously flag a previously unknown enzyme system in bacteriophage DNA; and OpenAI and Google DeepMind each shipped narrower, more workmanlike updates the same day.
 
 01 · Meta Connect 2026: Muse becomes the center of Meta's entire AI and hardware strategy
+Running story: https://ai.heybrahim.com/stories/meta-muse-platform.html
 Per Mashable's keynote recap, Zuckerberg held a live demo talking to his Muse assistant ("Agrippa") through Meta's glasses, introduced Muse Voice for customizing the assistant's voice, and had it search his calendar for a "handheld device" the team is building. AI at Meta's own account additionally unveiled Muse Realtime Avatar, turning Muse's real-time voice into an interactive on-screen avatar. New partnerships with Shopify and Expedia were also announced, with more said to be coming.
 Signal: this isn't a new product so much as a repositioning — glasses, avatars and partnerships are now framed as extensions of one assistant, Muse, rather than separate bets. Zuckerberg said he expects Muse to become a "superintelligence" used by billions; that ambition now has to carry the whole keynote's weight.
 Source: https://mashable.com/tech/everything-announced-meta-connect-2026

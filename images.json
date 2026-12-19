@@ -352,5 +352,12 @@
     "page": "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again",
     "rank": 1,
     "story": "OpenAI ships Skydive, a voice-driven computer-use agent for the ChatGPT Mac app"
+  },
+  "2026-12-19": {
+    "alt": "A person with a backpack walks toward a glass office building bearing a colorful Google sign, surrounded by trees and landscaped paths.",
+    "image": "https://runtimewire.com/og/google-deepmind-launches-gemini-helium-cutting-output-tokens-over-40-from.16x9.jpg?v=og2-3qcd5l",
+    "page": "https://runtimewire.com/article/google-deepmind-launches-gemini-helium-cutting-output-tokens-over-40-from",
+    "rank": 1,
+    "story": "Google DeepMind drops Gemini Helium, a faster and cheaper Gemini model"
   }
 }
