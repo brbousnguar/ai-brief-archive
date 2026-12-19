@@ -14,6 +14,16 @@
     <itunes:type>episodic</itunes:type>
     <lastBuildDate>Sat, 19 Dec 2026 10:29:00 +0100</lastBuildDate>
     <item>
+      <title>Google ships Gemini Helium, a faster, cheaper model aimed at coding subagents</title>
+      <link>https://ai.heybrahim.com/briefs/2026-12-19.html</link>
+      <guid>https://ai.heybrahim.com/briefs/2026-12-19.html</guid>
+      <pubDate>Sat, 19 Dec 2026 10:29:00 +0100</pubDate>
+      <description>First brief since Dec 15. OpenAI says its models tuned inference kernels for Etched&#x27;s unseen chip, Meta&#x27;s Muse Video 2 is topping video leaderboards, and Anthropic updated FlashProve. GPT-6.3 Astra, which the last briefs missed, is back in the feed.</description>
+      <enclosure url="https://ai.heybrahim.com/audio/2026-12-19.mp3" length="1927781" type="audio/mpeg"/>
+      <itunes:duration>385</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>OpenAI&#x27;s Skydive lets ChatGPT drive your Mac by voice in near real time</title>
       <link>https://ai.heybrahim.com/briefs/2026-12-15.html</link>
       <guid>https://ai.heybrahim.com/briefs/2026-12-15.html</guid>
