@@ -14,6 +14,16 @@
     <itunes:type>episodic</itunes:type>
     <lastBuildDate>Mon, 21 Dec 2026 15:35:00 +0100</lastBuildDate>
     <item>
+      <title>OpenAI opens Voyager, a program for unreleased models, starting with GPT-Ada</title>
+      <link>https://ai.heybrahim.com/briefs/2026-12-21.html</link>
+      <guid>https://ai.heybrahim.com/briefs/2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:35:00 +0100</pubDate>
+      <description>First brief since Dec 19. OpenAI also posted a claimed proof of the Birch and Swinnerton-Dyer rank conjecture, NVIDIA and Anthropic are trading shots over restricting AI research, and Mistral released open-weight Mistral 5 models. Nothing moved on Gemini Helium.</description>
+      <enclosure url="https://ai.heybrahim.com/audio/2026-12-21.mp3" length="1913380" type="audio/mpeg"/>
+      <itunes:duration>383</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Google ships Gemini Helium, a faster, cheaper model aimed at coding subagents</title>
       <link>https://ai.heybrahim.com/briefs/2026-12-19.html</link>
       <guid>https://ai.heybrahim.com/briefs/2026-12-19.html</guid>
