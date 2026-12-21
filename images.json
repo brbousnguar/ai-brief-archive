@@ -359,5 +359,12 @@
     "page": "https://runtimewire.com/article/google-deepmind-launches-gemini-helium-cutting-output-tokens-over-40-from",
     "rank": 1,
     "story": "Google DeepMind drops Gemini Helium, a faster and cheaper Gemini model"
+  },
+  "2026-12-21": {
+    "alt": "",
+    "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/jensen-huang-201338458-16x9_0.png?VersionId=svEPS1nqzqzqeD4vV8OEMyVGZdHb9ZuS",
+    "page": "https://www.indiatoday.in/amp/technology/story/nvidia-anthropic-ai-row-jensen-huang-backs-open-weight-models-3065230-2026-12-20",
+    "rank": 3,
+    "story": "NVIDIA hits back at Anthropic over limits on AI research"
   }
 }
