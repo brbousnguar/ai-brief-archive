@@ -366,5 +366,12 @@
     "page": "https://www.indiatoday.in/amp/technology/story/nvidia-anthropic-ai-row-jensen-huang-backs-open-weight-models-3065230-2026-12-20",
     "rank": 3,
     "story": "NVIDIA hits back at Anthropic over limits on AI research"
+  },
+  "2026-12-28": {
+    "alt": "Sam Altman wants a federal agency to eventually cap AI intelligence",
+    "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/openai-sam-altman-1200x630.jpg",
+    "page": "https://qz.com/sam-altman-federal-agency-ai-limits-122426",
+    "rank": 1,
+    "story": "Altman asks the US government for a federal AI agency"
   }
 }
